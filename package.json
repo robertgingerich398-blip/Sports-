@@ -1,0 +1,14 @@
+{
+  "name": "scores-line",
+  "version": "1.0.0",
+  "description": "Call a phone number or send an email to get your teams' scores",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-call.js"
+  },
+  "dependencies": {
+    "imapflow": "^2.12.2",
+    "nodemailer": "^10.6.3"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Kentucky",
+    "league": "basketball/mens-college-basketball",
+    "id": "96",
+    "keywords": ["kentucky", "wildcats", "uk", "cats"]
+  },
+  {
+    "name": "Warriors",
+    "league": "basketball/nba",
+    "id": "9",
+    "keywords": ["warriors", "golden state", "gsw", "dubs"]
+  }
+]
